@@ -89,6 +89,90 @@ Follow the existing code style and patterns:
 - **Conventional commits** — `feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`
 - **Dark-academic theme** — Use `bg-[#131314]`, glassmorphism utilities
 
+---
+
+## 📝 Conventional Commits
+
+This project follows the [Conventional Commits](https://www.conventionalcommits.org/) specification. All commit messages must follow this format:
+
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+### Commit Types
+
+| Type | Description | Example |
+|------|-------------|---------|
+| `feat` | A new feature | `feat: add flashcard spaced repetition` |
+| `fix` | A bug fix | `fix: resolve PDF parsing memory leak` |
+| `docs` | Documentation only changes | `docs: update getting started guide` |
+| `refactor` | Code change that neither fixes a bug nor adds a feature | `refactor: simplify RAG pipeline` |
+| `test` | Adding missing tests or correcting existing tests | `test: add unit tests for SM-2 scheduler` |
+| `chore` | Changes to the build process, auxiliary tools, libraries | `chore: upgrade Next.js to 16.2.6` |
+| `style` | Formatting, missing semi colons, etc; no code change | `style: format with prettier` |
+| `perf` | A code change that improves performance | `perf: optimize flashcard render loop` |
+| `ci` | Changes to CI configuration files and scripts | `ci: add playwright to github actions` |
+| `build` | Changes that affect the build system or external dependencies | `build: update tailwindcss to v4` |
+
+### Scope (Optional)
+
+The scope provides additional context about which part of the codebase is affected:
+
+```
+feat(flashcards): add SM-2 algorithm support
+fix(api): handle rate limit errors gracefully
+docs(readme): update environment variables
+refactor(tutor): extract skill tree logic
+test(hooks): add tests for useIdentity
+chore(deps): update @supabase/supabase-js
+```
+
+### Breaking Changes
+
+If a commit introduces a breaking change, append `!` after the type/scope and add `BREAKING CHANGE:` in the footer:
+
+```
+feat(api)!: change user profile response structure
+
+BREAKING CHANGE: The user profile endpoint now returns a flat object instead of nested structure. Update your clients accordingly.
+```
+
+### Commit Message Guidelines
+
+1. **Use the imperative mood** — "add" not "added" or "adds"
+2. **Keep the subject line ≤ 50 characters** — Wrap body at 72 characters
+3. **Reference issues** — `Fixes #123`, `Closes #456`, `Refs #789`
+4. **One logical change per commit** — Split large changes into multiple commits
+
+### Examples
+
+```bash
+# Feature
+git commit -m "feat(flashcards): add spaced repetition SM-2 algorithm"
+
+# Bug fix
+git commit -m "fix(pdf): handle password-protected PDFs gracefully
+
+Closes #234"
+
+# Documentation
+git commit -m "docs: add environment setup guide for local LLMs"
+
+# Refactor
+git commit -m "refactor(tutor): extract skill tree into separate module
+
+This improves testability and allows reuse in the dashboard."
+
+# Breaking change
+git commit -m "feat(api)!: migrate to Supabase Auth v2
+
+BREAKING CHANGE: Auth tokens now use JWT format. Update middleware."
+```
+
 ### 3. Test Your Changes
 
 ```bash
