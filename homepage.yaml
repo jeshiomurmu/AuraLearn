@@ -1,0 +1,22 @@
+- generic [active] [ref=e1] [box=0,0,1280,720]:
+  - generic [ref=e2] [box=0,0,1280,720]:
+    - navigation [ref=e3] [box=0,0,1280,86]:
+      - generic [ref=e4] [box=32,29,91,28]: AuraLearn
+      - link "Enter Studio →" [ref=e5] [cursor=pointer] [box=1098,24,150,38]:
+        - /url: /tutor
+    - main [ref=e6] [box=0,86,1280,554]:
+      - generic [ref=e7] [box=128,112,1024,502]:
+        - heading "Learning Deconstructed." [level=1] [ref=e8] [box=128,112,1024,216]
+        - generic [ref=e9] [box=128,424,1024,190]:
+          - generic [ref=e10] [box=128,473,309,141]:
+            - text: 01 / Philosophy
+            - paragraph [ref=e11] [box=128,497,309,117]: We believe in Socratic discovery over generative answers. AuraLearn doesn't give you the solution; it builds your capacity to find it.
+          - generic [ref=e12] [box=485,473,309,141]:
+            - text: 02 / Infrastructure
+            - paragraph [ref=e13] [box=485,497,309,88]: Local-first inference. Zero servers. Zero tracking. Your knowledge base exists only on your hardware.
+          - generic [ref=e14] [box=843,473,309,141]:
+            - text: 03 / Access
+            - paragraph [ref=e15] [box=843,497,309,88]: Bridging the digital divide by optimizing AI for low-resource environments and legacy hardware.
+    - contentinfo [ref=e16] [box=0,640,1280,80]: © 2026 AuraLearn Studio — Designed for Intellectual Vitality
+  - button "Open Next.js Dev Tools" [ref=e22] [cursor=pointer] [box=22,666,32,32]
+  - alert [ref=e26] [box=-1,719,1,1]
